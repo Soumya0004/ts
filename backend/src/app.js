@@ -1,9 +1,11 @@
 const express = require('express');
+const cors = require('cors');
 const multer = require('multer');
 const uploadImage = require('./services/storage.service');
 const postModel = require('./models/note.model');
 
 const app = express();
+app.use(cors());
 app.use(express.json());
 
 // Configure multer for file uploads    
